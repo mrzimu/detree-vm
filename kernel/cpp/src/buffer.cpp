@@ -114,7 +114,8 @@ namespace detree {
             }
             else if constexpr ( std::is_signed_v<T> )
             { return static_cast<std::uint64_t>( static_cast<std::int64_t>( value ) ); }
-            else { return static_cast<std::uint64_t>( value ); }
+            else
+            { return static_cast<std::uint64_t>( value ); }
         }
 
         /**
@@ -203,7 +204,8 @@ namespace detree {
                         }
                         else if ( is_signed_typecode( typecode ) )
                         { out[i] = from_bits<T>( decode_signed( element, typecode ) ); }
-                        else { out[i] = from_bits<T>( decode_unsigned( element, typecode ) ); }
+                        else
+                        { out[i] = from_bits<T>( decode_unsigned( element, typecode ) ); }
                     }
                 }
             }

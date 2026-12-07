@@ -228,8 +228,7 @@ size_t detree_acquire_outputs( detree_machine* machine, detree_output* out, size
             out[i].owner = new detree_owner{ buffer.storage() };
         }
         return count;
-    } catch ( const std::exception& error )
-    { set_error( DETREE_ERROR, error.what() ); }
+    } catch ( const std::exception& error ) { set_error( DETREE_ERROR, error.what() ); }
     return 0;
 }
 

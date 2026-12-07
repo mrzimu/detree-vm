@@ -136,7 +136,8 @@ namespace detree {
         else if ( dtype == "int64" ) { out = Typecode::INT64; }
         else if ( dtype == "float32" ) { out = Typecode::FLOAT32; }
         else if ( dtype == "float64" ) { out = Typecode::FLOAT64; }
-        else { return false; }
+        else
+        { return false; }
         return true;
     }
 
