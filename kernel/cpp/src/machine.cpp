@@ -261,8 +261,8 @@ namespace detree {
         case Op::MUL: reg( ins.rd ) = reg( ins.ra ) * reg( ins.rb ); return;
         case Op::DIV_S: {
             const std::int64_t divisor = to_signed( reg( ins.rb ) );
-            reg( ins.rd )              = divisor == 0 ? 0
-                                                      : static_cast<std::uint64_t>( trunc_div(
+            reg( ins.rd ) = divisor == 0 ? 0
+                                         : static_cast<std::uint64_t>( trunc_div(
                                                to_signed( reg( ins.ra ) ), divisor ) );
             return;
         }
